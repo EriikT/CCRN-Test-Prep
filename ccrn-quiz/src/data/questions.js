@@ -3858,15 +3858,15 @@ const questions = [
   },
   {
     "id": 292,
-    "question": "A 22-year-old male patient, with a known history of Wolff-Parkinson-White (WPW) syndrome, developed preexcited atrial fibrillation (AF) at a rate of 170 beats/ minute. The nurse should anticipate the administration of which of the following medications?",
+    "question": "A 28-year-old patient with a history of Wolff-Parkinson-White (WPW) syndrome presents with palpitations. The ECG reveals preexcited atrial fibrillation with a ventricular rate of 185 beats/minute. The patient's blood pressure is 118/76 mmHg, and the patient is alert and hemodynamically stable. Which medication should the nurse anticipate administering?",
     "answers": [
-      "adenosine (Adenocard)",
-      "diltiazem (Cardizem)",
-      "esmolol (Brevibloc)",
-      "digoxin (Lanoxin)"
+      "IV diltiazem",
+      "IV procainamide",
+      "IV esmolol",
+      "IV adenosine"
     ],
-    "correctAnswer": "C",
-    "explanation": "UNSAFE KEY: esmolol and all other listed AV nodal blockers are contraindicated in preexcited AF. Stable patients may receive procainamide or ibutilide; unstable patients require synchronized cardioversion. Do not use the keyed answer clinically."
+    "correctAnswer": "B",
+    "explanation": "IV procainamide is recommended for hemodynamically stable patients with preexcited atrial fibrillation because it slows conduction through the accessory pathway and may restore normal sinus rhythm. AV nodal blocking agents, such as diltiazem, esmolol, and adenosine, are contraindicated because they may promote rapid ventricular conduction through the accessory pathway, potentially resulting in ventricular fibrillation. If the patient becomes hemodynamically unstable, synchronized electrical cardioversion is indicated."
   },
   {
     "id": 293,
