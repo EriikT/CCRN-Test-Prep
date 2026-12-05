@@ -112,6 +112,10 @@ function App() {
               50 Questions
             </button>
 
+            <button onClick={() => startQuiz(150)}>
+              150 Questions
+            </button>
+
             <button onClick={() => startQuiz("all")}>
               All {questions.length} Questions
             </button>
